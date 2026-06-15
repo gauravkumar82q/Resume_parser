@@ -4,6 +4,9 @@ AI Resume Analyzer & ATS Scorer
 Built with: Streamlit · spaCy · scikit-learn (TF-IDF) · pdfplumber · python-docx
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import streamlit as st
 import plotly.graph_objects as go
 import pandas as pd
